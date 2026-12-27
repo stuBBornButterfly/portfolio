@@ -65,3 +65,11 @@ export interface EducationItem {
   period: string
   achievements?: string[]
 }
+
+export interface TrainingItem {
+  course: string
+  org: string
+  location: string
+  period: string
+  details: string[]
+}
