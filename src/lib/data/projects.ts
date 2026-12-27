@@ -2,6 +2,31 @@ import type { Project } from "@/types"
 
 export const projects: Project[] = [
   {
+    title: "VeriSearch: RL-Trained Retrieval Reasoning with a Faithfulness Reward",
+    blurb:
+      "A small LLM trained with GRPO to interleave reasoning and retrieval: it decides when to search, what to search for, and when it has enough evidence to answer. The reward pays for correct answers and for claims the retrieved passages actually support, and charges for every search, training the agent to be accurate, grounded, and frugal rather than scripting the loop by hand.",
+    period: "2026",
+    tech: [
+      "Python",
+      "PyTorch",
+      "Qwen2.5-1.5B",
+      "TRL (GRPO)",
+      "vLLM",
+      "LoRA",
+      "FAISS",
+      "BGE Embeddings",
+      "DeBERTa-v3 NLI",
+      "FastAPI",
+    ],
+    highlights: [
+      "Trained a Qwen2.5-1.5B policy with GRPO on a three-term reward (answer F1, NLI-verified faithfulness, and a tunable per-search cost); against prompted iterative RAG it lifts answer F1 by +0.151 [+0.135, +0.167], lowers the unsupported-claim rate, and searches less, each with its 95% bootstrap interval on the required side of zero.",
+      "Built the full pipeline on a single 12 GB RTX 3060: FAISS HNSW retrieval over a BGE-small index, a DeBERTa-v3 NLI faithfulness scorer, a colocated vLLM rollout with LoRA and fused (Liger) loss, and a lambda sweep tracing the accuracy-versus-searches frontier.",
+      "Shipped as a strict-typed package (mypy --strict, 99% unit coverage, every reported number carrying a bootstrap interval), served over the episode loop via FastAPI with a load benchmark, and gated by a Jenkins CI pipeline including a nightly eval-regression stage.",
+    ],
+    github: "https://github.com/stuBBornButterfly/VeriSearch",
+    featured: true,
+  },
+  {
     title: "NeuroGraph: EEG Mental-Health Platform + Verified Student Assistant",
     blurb:
       "An EEG mental-health research platform on a Neo4j knowledge graph, paired with a knowledge-verified LangGraph student assistant: it screens resting-state EEG for depression signal with full provenance, then answers questions over the study graph, policies, and research with source-checked, crisis-aware replies. A research and screening prototype, not a diagnostic tool.",
