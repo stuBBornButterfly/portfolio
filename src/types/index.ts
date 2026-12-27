@@ -1,6 +1,6 @@
 import type { LucideIcon } from "lucide-react"
 
-export type BrandIconName = "github" | "linkedin"
+export type BrandIconName = "github" | "linkedin" | "youtube"
 
 export interface SocialLink {
   label: string

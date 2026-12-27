@@ -20,6 +20,7 @@ export const profile: Profile = {
   socials: [
     { label: "GitHub", href: "https://github.com/stuBBornButterfly", icon: "github" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/ayesha-siddika-960140294/", icon: "linkedin" },
+    { label: "YouTube", href: "https://www.youtube.com/@NotesWithAyesha", icon: "youtube" },
     { label: "Email", href: "mailto:ayeshasiddika17.sabr@gmail.com", icon: "mail" },
   ],
 }
