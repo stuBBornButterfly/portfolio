@@ -5,7 +5,7 @@ export const education: EducationItem[] = [
     school: "BRAC University",
     degree: "Bachelor of Science in Computer Science",
     location: "Dhaka, Bangladesh",
-    period: "Jan 2022 - Expected July 2026",
+    period: "Jan 2022 - December 2026",
     achievements: [
       "B.Sc. thesis: cross-lingual probing of multilingual LLMs for Bangla dyslexia screening.",
       "Executive, BRAC University Computer Club (2022 - 2024).",
