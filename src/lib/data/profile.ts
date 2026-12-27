@@ -11,7 +11,7 @@ export const profile: Profile = {
   ],
   tagline: "Building end-to-end ML systems over language, vision, and large models.",
   bio: "Computer Science student specializing in data science, machine learning, and deep learning. I build end-to-end ML pipelines covering data collection, preprocessing, feature engineering, model training, and evaluation across NLP, computer vision, and large language models. Proficient in Python, SQL, statistical analysis, and data visualization, with hands-on experience deploying models to production. Passionate about turning complex, real-world data into actionable and socially beneficial insights.",
-  location: "Banasree, Dhaka-1219, Bangladesh",
+  location: "Dhaka, Bangladesh",
   email: "ayeshasiddika17.sabr@gmail.com",
   github: "https://github.com/stuBBornButterfly",
   linkedin: "https://www.linkedin.com/in/ayesha-siddika-960140294/",
