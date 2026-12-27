@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react"
 import { ArrowRight, Mail } from "lucide-react"
-import { brandIcons, GithubIcon } from "@/components/shared/BrandIcons"
+import { brandIcons } from "@/components/shared/BrandIcons"
 import { profile } from "@/lib/data/profile"
 
 function useTypewriter(words: string[]) {
@@ -78,15 +78,6 @@ export function Hero() {
           >
             Get in Touch
             <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
-          </a>
-          <a
-            href={profile.github}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3 text-sm font-semibold text-foreground transition-colors hover:border-sky-400/50 hover:text-sky-300"
-          >
-            <GithubIcon className="size-4" />
-            View GitHub
           </a>
         </div>
 
